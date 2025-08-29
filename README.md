@@ -1,2 +1,2 @@
 # requ
-create by me wilka
+awali semua kegiatan dengan bismillah
